@@ -1,6 +1,7 @@
 .DS_Store
 reveal_to_ppt_app/.venv/
 reveal_to_ppt_app/__pycache__/
+__pycache__/
 reveal_to_ppt_app/.streamlit/
 reveal_to_ppt_app/*.pptx
 reveal_to_ppt_app/*.zip
